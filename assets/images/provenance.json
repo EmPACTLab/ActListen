@@ -1,0 +1,348 @@
+{
+  "teaser.webp": {
+    "source": "figures/teaser-17Nov.pdf",
+    "dimensions": [
+      2400,
+      1171
+    ],
+    "bytes": 321490
+  },
+  "method.webp": {
+    "source": "figures/actlisten_method_16Nov_morning.pdf",
+    "dimensions": [
+      2400,
+      802
+    ],
+    "bytes": 189972
+  },
+  "dataset-pipeline.webp": {
+    "source": "figures/dataset-gen-pipeline-16Nov.pdf",
+    "dimensions": [
+      2400,
+      576
+    ],
+    "bytes": 119162
+  },
+  "indoor-analysis.webp": {
+    "source": "figures/indoor-graph-17nov.pdf",
+    "dimensions": [
+      2400,
+      624
+    ],
+    "bytes": 129688
+  },
+  "indoor-qualitative.webp": {
+    "source": "figures/actlisten_qual_16Nov_eve.pdf",
+    "dimensions": [
+      2400,
+      682
+    ],
+    "bytes": 141630
+  },
+  "baseline-comparison.webp": {
+    "source": "figures/comapring-methods-qual-night.pdf",
+    "dimensions": [
+      2400,
+      2266
+    ],
+    "bytes": 442418
+  },
+  "outdoor-qualitative.webp": {
+    "source": "suppl_images/qualitative_outdoor_by_distance.pdf",
+    "dimensions": [
+      2000,
+      1447
+    ],
+    "bytes": 265056
+  },
+  "hero-pointcloud.webp": {
+    "source": "raw-figures-ppt/Teaser-Shared.pptx: ppt/media/image10.png",
+    "dimensions": [
+      1754,
+      897
+    ],
+    "bytes": 782616
+  },
+  "indoor-scene.webp": {
+    "source": "raw-figures-ppt/Teaser-Shared.pptx: ppt/media/image4.png",
+    "dimensions": [
+      792,
+      422
+    ],
+    "bytes": 58376,
+    "crop_pixels": [
+      267,
+      412,
+      1059,
+      834
+    ]
+  },
+  "outdoor-scene.webp": {
+    "source": "raw-figures-ppt/Teaser-Shared.pptx: ppt/media/image6.png",
+    "dimensions": [
+      839,
+      548
+    ],
+    "bytes": 66954,
+    "crop_pixels": [
+      244,
+      335,
+      1083,
+      883
+    ]
+  },
+  "empact-logo.webp": {
+    "source": "figures/empact_logo_cropped.pdf",
+    "dimensions": [
+      900,
+      350
+    ],
+    "bytes": 31298
+  },
+  "automan-logo.webp": {
+    "source": "figures/automan.png",
+    "dimensions": [
+      572,
+      122
+    ],
+    "bytes": 15898,
+    "note": "Original transparent logo composited over white."
+  },
+  "progressive-ground-truth.webp": {
+    "source": "figures/actlisten_qual_16Nov_eve.pdf: panel (b)",
+    "dimensions": [
+      825,
+      630
+    ],
+    "bytes": 31930,
+    "crop_pixels": [
+      120,
+      1335,
+      945,
+      1965
+    ]
+  },
+  "progressive-position-1.webp": {
+    "source": "figures/actlisten_qual_16Nov_eve.pdf: panel (b)",
+    "dimensions": [
+      825,
+      630
+    ],
+    "bytes": 30326,
+    "crop_pixels": [
+      1029,
+      1335,
+      1854,
+      1965
+    ]
+  },
+  "progressive-position-2.webp": {
+    "source": "figures/actlisten_qual_16Nov_eve.pdf: panel (b)",
+    "dimensions": [
+      825,
+      630
+    ],
+    "bytes": 35468,
+    "crop_pixels": [
+      1926,
+      1335,
+      2751,
+      1965
+    ]
+  },
+  "progressive-position-3.webp": {
+    "source": "figures/actlisten_qual_16Nov_eve.pdf: panel (b)",
+    "dimensions": [
+      825,
+      630
+    ],
+    "bytes": 34378,
+    "crop_pixels": [
+      2832,
+      1335,
+      3657,
+      1965
+    ]
+  },
+  "progressive-position-4.webp": {
+    "source": "figures/actlisten_qual_16Nov_eve.pdf: panel (b)",
+    "dimensions": [
+      825,
+      630
+    ],
+    "bytes": 35154,
+    "crop_pixels": [
+      3732,
+      1335,
+      4557,
+      1965
+    ]
+  },
+  "progressive-position-5.webp": {
+    "source": "figures/actlisten_qual_16Nov_eve.pdf: panel (b)",
+    "dimensions": [
+      825,
+      630
+    ],
+    "bytes": 36020,
+    "crop_pixels": [
+      4632,
+      1335,
+      5457,
+      1965
+    ]
+  },
+  "ntu-logo.webp": {
+    "source": "https://www.ntu.edu.sg/ResourcePackages/NTU/assets/images/NTU_Logo.png",
+    "source_page": "https://www.ntu.edu.sg/",
+    "dimensions": [
+      3006,
+      1079
+    ],
+    "bytes": 104862,
+    "format": "Lossless WebP conversion of official PNG; original dimensions, alpha transparency, artwork and colours preserved.",
+    "rights": "NTU Singapore institutional mark. Trademark belongs to Nanyang Technological University. No open-content licence asserted.",
+    "brand_guidelines": "https://www3.ntu.edu.sg/CorpComms2/NTU%20Quick%20Brand%20Guide%202017.pdf",
+    "display_note": "Display complete crest and university wordmark together on clear white background; retain aspect ratio and clear space."
+  },
+  "video-poster.webp": {
+    "source": "User-supplied assets/Video.mp4, relocated unchanged to assets/videos/audliseg-showcase.mp4",
+    "video_frame_seconds": 1.0,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "bytes": 40848,
+    "video_sha256": "2ee23ea5172407b5e0d583daa72dc816cab45b43d28f05687b80b46709ac8fa9"
+  },
+  "progressive-examples.webp": {
+    "source": "suppl_images/qualitative_progressive.pdf",
+    "dimensions": [
+      2370,
+      2400
+    ],
+    "bytes": 429760,
+    "conversion": "Complete original PDF page rendered at 2400-pixel maximum dimension; no scientific content changes or crops.",
+    "caption_caveat": "Four selected indoor examples across one to five listening positions; ground truth orange, correct teal, false positives purple, missed red; outlined circles earlier receiver poses, triangle current receiver. Same reference LiDAR scan throughout. Per-example mask IoU, not dataset averages. Refrigerator found at view 2, door/fan at view 3, TV at view 5."
+  },
+  "indoor-distance.webp": {
+    "source": "suppl_images/qualitative_by_distance.pdf",
+    "dimensions": [
+      2400,
+      1859
+    ],
+    "bytes": 359764,
+    "conversion": "Complete original PDF page rendered at 2400-pixel maximum dimension; no scientific content changes or crops.",
+    "caption_caveat": "Selected indoor ground-truth/prediction pairs across near/mid/far tiers; panel IoUs are selected per-example values, not tier-average performance."
+  },
+  "indoor-ambiguity.webp": {
+    "source": "suppl_images/qualitative_by_setting.pdf",
+    "dimensions": [
+      2400,
+      1859
+    ],
+    "bytes": 372588,
+    "conversion": "Complete original PDF page rendered at 2400-pixel maximum dimension; no scientific content changes or crops.",
+    "caption_caveat": "Selected indoor ground-truth/prediction pairs for S1 no distractor, S2 other-category distractors, S3 same-category distractor. IoUs are per-example values."
+  },
+  "outdoor-classes.webp": {
+    "source": "suppl_images/qualitative_outdoor_by_class.pdf",
+    "dimensions": [
+      2400,
+      573
+    ],
+    "bytes": 131976,
+    "conversion": "Complete original PDF page rendered at 2400-pixel maximum dimension; no scientific content changes or crops.",
+    "caption_caveat": "Four selected ground-truth/prediction pairs for car, moving-car, other-vehicle, truck, all engine sounds. No comparison between numbers of listening positions is shown."
+  },
+  "failure-modes.webp": {
+    "source": "suppl_images/failure_modes.pdf",
+    "dimensions": [
+      2400,
+      2304
+    ],
+    "bytes": 431048,
+    "conversion": "Complete original PDF page rendered at 2400-pixel maximum dimension; no scientific content changes or crops.",
+    "caption_caveat": "Six representative failures: indoor proposal-limited microwave, partial refrigerator mask, wrong refrigerator selection, diffuse door mask; outdoor proposal-limited car and wrong car selection. These are failure examples, not average performance."
+  },
+  "distance-distributions.webp": {
+    "source": "suppl_images/audliseg_distance_tiers.pdf",
+    "dimensions": [
+      2400,
+      1144
+    ],
+    "bytes": 102686,
+    "conversion": "Complete original PDF page rendered at 2400-pixel maximum dimension; no scientific content changes or crops.",
+    "caption_caveat": "Complete-dataset observation distance histograms (4800 indoor,1700 outdoor); near/mid/far indoor counts2735/1416/649 with boundaries3m/5m; outdoor counts542/593/565 with boundaries5m/9m. Not test-only statistics."
+  },
+  "source-layout.webp": {
+    "source": "suppl_images/audliseg_source_layout.pdf",
+    "dimensions": [
+      2400,
+      1358
+    ],
+    "bytes": 302072,
+    "conversion": "Complete original PDF page rendered at 2400-pixel maximum dimension; no scientific content changes or crops.",
+    "caption_caveat": "Receiver-centred source locations for complete indoor/outdoor observation sets; lateral right-positive and forward axes in metres; triangle reference receiver p0, dashed tier boundaries. Not robot trajectory maps."
+  },
+  "distractor-settings.webp": {
+    "source": "suppl_images/distractor_settings.pdf",
+    "dimensions": [
+      2400,
+      1218
+    ],
+    "bytes": 236448,
+    "conversion": "Complete original PDF page rendered at 2400-pixel maximum dimension; no scientific content changes or crops.",
+    "caption_caveat": "Three representative instance-ambiguity layouts and full-indoor counts: S1=94(2.0%),S2=3681(76.7%),S3=1025(21.4%). Exactly one active source in each observation; orange active,blue silent same-class,purple silent other sound-capable class; triangle receiver."
+  },
+  "category-distribution.webp": {
+    "source": "suppl_images/indoor_categories.pdf",
+    "dimensions": [
+      2400,
+      1901
+    ],
+    "bytes": 117682,
+    "conversion": "Complete original PDF page rendered at 2400-pixel maximum dimension; no scientific content changes or crops.",
+    "caption_caveat": "All16 indoor categories have300observations each; stacked colour shows near/mid/far tiers. Distribution counts, not segmentation performance."
+  },
+  "target-points.webp": {
+    "source": "suppl_images/audliseg_target_points.pdf",
+    "dimensions": [
+      2400,
+      1389
+    ],
+    "bytes": 279928,
+    "conversion": "Complete original PDF page rendered at 2400-pixel maximum dimension; no scientific content changes or crops.",
+    "caption_caveat": "Target-instance LiDAR point counts against source-receiver distance over full dataset; logarithmic vertical axis; black curves binned median. Point density/geometry statistic, not model accuracy."
+  },
+  "indoor-classes.webp": {
+    "source": "suppl_images/qualitative_by_class.pdf",
+    "dimensions": [
+      2400,
+      2171
+    ],
+    "bytes": 458462,
+    "conversion": "Complete original PDF page rendered at 2400-pixel maximum dimension; no scientific content changes or crops.",
+    "caption_caveat": "Selected ground-truth/prediction examples for all16 indoor categories, with distance-tier/ambiguity/IoU labels. Distinct from main3-class qualitative figure; not class-average accuracy."
+  },
+  "snap-comparison.webp": {
+    "source": "suppl_images/qualitative_vs_snap.pdf",
+    "dimensions": [
+      2400,
+      2005
+    ],
+    "bytes": 403984,
+    "conversion": "Complete original PDF page rendered at 2400-pixel maximum dimension; no scientific content changes or crops.",
+    "caption_caveat": "Six selected indoor comparisons: ground truth, SNAP, ActListen. Per-example mask IoUs. Source label SNAP alone; do not infer a different SNAP prompting variant without manuscript protocol."
+  },
+  "echosegnet-comparison.webp": {
+    "source": "suppl_images/qualitative_vs_echosegnet.pdf",
+    "dimensions": [
+      2400,
+      1402
+    ],
+    "bytes": 447222,
+    "conversion": "Complete original PDF page rendered at 2400-pixel maximum dimension; no scientific content changes or crops.",
+    "caption_caveat": "Four selected held-out 3DAVS-S34-O7 comparisons against EchoSegnet: microwave, telephone, coffee maker, alarm clock. This is a separate cross-task acoustic-feature adaptation inside the EchoSegnet audiovisual pipeline; BOTH methods use the same RGB-audio inputs and 3D reconstruction components. Do not present this as complete no-RGB LiDAR-only ActListen or AudLiSeg results."
+  }
+}
