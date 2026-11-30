@@ -51,11 +51,12 @@ python -m http.server 8000
 
 ## 论文图像的安排
 
-正文采用最终稿实际引用的主图，未加入历史 Teaser、方法或结果图版本。完整 Teaser 位于标题、作者和机构标志之后；原来独立的彩色房间装饰图由 Teaser 总览替代。
+正文采用最终稿实际引用的主图，未加入历史 Teaser、方法或结果图版本。页面顺序为标题、作者及机构标志 → “Find the object you hear.” 深色点云展示 → 完整 Teaser → 研究介绍。点云展示保留原来的视觉效果，Teaser 紧随其后。
 
 | 位置 | 图像及阅读目的 |
 | --- | --- |
-| 首屏总览 | `teaser.webp`：原论文完整总览图，串联数据、主动聆听和结果；保留原图并注明统计口径 |
+| 首屏点云展示 | `hero-pointcloud.webp`：保留 “Find the object you hear.” 原有深色点云视觉 |
+| 紧接首屏的论文总览 | `teaser.webp`：完整 Teaser 串联数据、主动聆听和结果；保留原图并注明统计口径 |
 | 主动聆听 | 现有 microwave 交互示例；展开后可看四个补充材料中的逐步恢复样例 |
 | 定量结果之后 | `indoor-analysis.webp`：五位置的类别表现及距离、可见性与点云密度 |
 | 定性案例图集 | Indoor 下选择主图、全部 16 类、距离、干扰条件；Outdoor 下选择距离或车辆类别；Comparisons 下选择主图、SNAP 或独立的 EchoSegnet RGB–audio 适配实验 |
@@ -73,7 +74,7 @@ python -m http.server 8000
 
 单位置消融的 39.49% 为 768 个测试样本的平均值，不能与多位置宏平均直接作差。补充材料给出的同口径单位置宏平均为 38.75%，因此页面使用 **38.75% → 45.46%，+6.71 个百分点**。
 
-五步切换展示原稿中同一微波炉样例的真实图像，无样例级 mIoU，也没有模拟实时推理。首屏使用主论文完整 Teaser，并紧邻说明其单位置与五位置统计口径的差别。空间音频为渲染结果；室外分支使用真实 KITTI/SemanticKITTI 几何，未将其描述为真实麦克风采集实验。
+五步切换展示原稿中同一微波炉样例的真实图像，无样例级 mIoU，也没有模拟实时推理。首屏点云为输入几何示意；其后的完整 Teaser 紧邻说明单位置与五位置统计口径的差别。空间音频为渲染结果；室外分支使用真实 KITTI/SemanticKITTI 几何，未将其描述为真实麦克风采集实验。
 
 ## 设计参考
 
@@ -84,3 +85,17 @@ python -m http.server 8000
 - [Paparazzo · CVPR 2026](https://davidea97.github.io/paparazzo-page/)
 - [InterRVOS · CVPR 2026](https://cvlab-kaist.github.io/InterRVOS/)
 - [Embodied-R1 · ICLR 2026](https://embodied-r1.github.io/)
+
+## 作者和实验室链接
+
+作者的 Google Scholar 链接依据其本人主页或 NTU 官方教师页面的实际出站链接核对。EmPACT 标志链接至 `https://empactlab.github.io/EmPACT-Lab/`，AutoMan 标志链接至 `https://lvchen.wixsite.com/automan`；NTU 标志保留学校官网链接。所有外部链接在新标签页打开，并保留键盘焦点样式。
+
+| 作者 | 已核实的 Scholar ID | 核对来源 |
+| --- | --- | --- |
+| Haozhuang Chi | `-leHBjoAAAAJ` | [本人主页](https://fisher75.github.io/haozhuangchi.github.io/) |
+| Soumyaratna Debnath | `jxCqchYAAAAJ` | [本人主页源文件](https://github.com/SoumyaratnaDebnath/soumyaratnadebnath.github.io/blob/main/index.html) |
+| Haoyu Li | `U0fCevIAAAAJ` | [EmPACT 官方成员页](https://empactlab.github.io/EmPACT-Lab/people.html)，成员记录为 Li Haoyu |
+| Chen Lv | `UKVs2CEAAAAJ` | [AutoMan 论文页](https://lvchen.wixsite.com/automan/publications) |
+| Addison Lin Wang | `SReb2csAAAAJ` | [NTU EEE 教师名单](https://www.ntu.edu.sg/eee/eee-people/faculty-staff)，对应 linwang@ntu.edu.sg |
+
+Taorui Wang 的 Scholar 身份尚待确认，目前保留姓名文本，避免误链同名作者。
