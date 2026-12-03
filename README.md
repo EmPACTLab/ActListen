@@ -20,20 +20,22 @@ python -m http.server 8000
 
 仓库包含 `.nojekyll`。无需安装 npm 包或运行构建，也无需上传原始论文 ZIP。当前工作仅修改本地文件，没有代为推送或开启公开托管。
 
-## 后续补充 arXiv 和引用
+## 论文与引用
 
-- **arXiv**：在 `index.html` 中找到 `id="arxiv-link"`。目前为禁用的占位按钮。论文发布后，将它改成带真实 arXiv URL 的 `<a class="button primary">`，保留图标，删除 `disabled` 和 “Coming soon” 文案。
-- **BibTeX**：将正式 LaTeX BibTeX 内容填入 `id="bibtex"` 的 `<code>` 元素。`script.js` 检测到内容后，会自动显示引用、隐藏占位提示并启用复制按钮。填写内容时按 HTML 规则转义 `&`、`<`、`>` 等字符。
+- **arXiv**：`id="arxiv-link"` 已链接至 `https://arxiv.org/abs/2611.38645`。
+- **Paper (PDF)**：`id="paper-link"` 直接打开 `https://arxiv.org/pdf/2611.38645`，不在仓库重复存放论文 PDF。
+- **BibTeX**：`id="bibtex"` 和可下载的 `assets/actlisten.bib` 使用作者指定的 `@article{chi2026actlisten,...}`，保留 `{ActListen}`、`{3D}` 和 `{LiDAR}` 的大小写保护。更新时保持两处一致；引用无需 JavaScript 即可阅读，启用 JavaScript 后支持一键复制，复制失败时自动选中文本。
 - **代码与数据**：`id="code-link"` 目前为禁用的 “Code · Coming soon” 按钮。代码开放后改成真实仓库链接，并更新资源区的数据集状态。目前网页没有未公开仓库的入口。
-- **站点地址**：论文源稿写的是 `empactlab.github.io/ActListen/`，当前 Git remote 是 `SRD-NTU/ActListen`。确定最终托管地址后，再设置 canonical 和绝对 `og:image` URL；当前没有硬编码 canonical。
+- **站点地址**：arXiv 记录中的项目页为 `https://empactlab.github.io/ActListen/`，canonical、`og:url` 和绝对 `og:image` URL 使用该公开地址。当前 Git remote 仍为 `SRD-NTU/ActListen`，本次未修改远端或推送，发布时需确认托管工作流。
 
-按用户要求，arXiv 和 Code 均保留 Coming soon 占位，网站不包含本地论文 PDF 下载，引用区未预填出版信息。学校标志居中置于两个 NTU 实验室标志上方，完整保留原始颜色与比例。
+论文现以 arXiv 预印本形式公开；Code 和数据集仍保留 Coming soon 状态，不标注未确认的会议录用信息。NTU 学校标志位于左侧，EmPACT 与 AutoMan 实验室标志位于右侧，三者同一横排展示，按视觉分量调整尺寸，AutoMan 适当缩小并垂直居中，间距均衡，并随屏幕宽度调整尺寸；完整保留原始颜色、比例和链接。
 
 ## 文件与素材
 
 | 路径 | 内容 |
 | --- | --- |
-| `index.html` | 作者、完整 Teaser、五步聆听示例、方法、结果分析、案例图集、AudLiSeg、引用占位 |
+| `index.html` | 作者、论文链接、完整 Teaser、五步聆听示例、方法、结果分析、案例图集、AudLiSeg、BibTeX |
+| `assets/actlisten.bib` | 与页面引用区一致的可下载 BibTeX |
 | `styles.css` | 桌面及移动端样式、减少动态效果设置 |
 | `script.js` | 图表与条件切换、示例切换、图像放大、导航、引用复制 |
 | `assets/data/results.json` | 原稿中的室内对比数列与统计口径说明 |
@@ -88,14 +90,13 @@ python -m http.server 8000
 
 ## 作者和实验室链接
 
-作者的 Google Scholar 链接依据其本人主页或 NTU 官方教师页面的实际出站链接核对。EmPACT 标志链接至 `https://empactlab.github.io/EmPACT-Lab/`，AutoMan 标志链接至 `https://lvchen.wixsite.com/automan`；NTU 标志保留学校官网链接。所有外部链接在新标签页打开，并保留键盘焦点样式。
+作者的 Google Scholar 链接依据其本人主页、NTU 官方页面的实际出站链接或用户明确确认的信息核对。EmPACT 标志链接至 `https://empactlab.github.io/EmPACT-Lab/`，AutoMan 标志链接至 `https://lvchen.wixsite.com/automan`；NTU 标志保留学校官网链接。所有外部链接在新标签页打开，并保留键盘焦点样式。
 
 | 作者 | 已核实的 Scholar ID | 核对来源 |
 | --- | --- | --- |
 | Haozhuang Chi | `-leHBjoAAAAJ` | [本人主页](https://fisher75.github.io/haozhuangchi.github.io/) |
 | Soumyaratna Debnath | `jxCqchYAAAAJ` | [本人主页源文件](https://github.com/SoumyaratnaDebnath/soumyaratnadebnath.github.io/blob/main/index.html) |
 | Haoyu Li | `U0fCevIAAAAJ` | [EmPACT 官方成员页](https://empactlab.github.io/EmPACT-Lab/people.html)，成员记录为 Li Haoyu |
+| Taorui Wang | `k1fJCkIAAAAJ` | 用户于2026-11-30确认 |
 | Chen Lv | `UKVs2CEAAAAJ` | [AutoMan 论文页](https://lvchen.wixsite.com/automan/publications) |
 | Addison Lin Wang | `SReb2csAAAAJ` | [NTU EEE 教师名单](https://www.ntu.edu.sg/eee/eee-people/faculty-staff)，对应 linwang@ntu.edu.sg |
-
-Taorui Wang 的 Scholar 身份尚待确认，目前保留姓名文本，避免误链同名作者。

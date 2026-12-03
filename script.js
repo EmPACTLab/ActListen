@@ -18,7 +18,6 @@ videoPlayButton.addEventListener("click", async () => {
   }
 });
 
-// Resource status and citation content intentionally remain empty until release.
 const menuButton = document.querySelector(".menu-toggle");
 const navigation = document.querySelector("#navigation");
 function closeMenu() {
@@ -224,11 +223,7 @@ figureDialog.addEventListener("close", () => {
 
 const citation = document.querySelector("#bibtex");
 const copyButton = document.querySelector("#copy-citation");
-if (citation.textContent.trim()) {
-  citation.closest("pre").hidden = false;
-  document.querySelector("#citation-placeholder").hidden = true;
-  copyButton.disabled = false;
-}
+copyButton.disabled = !citation.textContent.trim();
 copyButton.addEventListener("click", async () => {
   if (!citation.textContent.trim()) return;
   const label = copyButton.querySelector("span");
